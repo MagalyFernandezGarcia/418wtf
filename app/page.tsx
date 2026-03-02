@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import { ExcuseGenerator } from '@/components/excuse-generator'
 
 export default function Home() {
