@@ -11,7 +11,6 @@ import {
   SelectValue,
 } from '@/components/ui/select'
 import { ContextEnum } from '@/components/excuse-generator'
-import { Dispatch, SetStateAction } from 'react'
 
 export const CaseSelector = ({
   context,
